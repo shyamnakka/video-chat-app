@@ -69,7 +69,7 @@ Users can create a room, share the room link, and join a video call with up to *
 ### 1. Clone repository
 
 ```bash
-git clone https://github.com/karthikgarikina/video-chat-app
+git clone https://github.com/shyamnakka/video-chat-app
 cd video-chat-app
 ```
 
